@@ -8,6 +8,14 @@
 
 Ferramenta de linha de comando em Python para apoiar a revisão de classificações NCM em planilhas Excel. Compara descrições de itens com o catálogo NCM/TIPI, ranqueia candidatos e gera uma planilha de resultado com recomendações e justificativas.
 
+## Como revisar uma sugestão de NCM?
+
+1. Em NCM.xlsx, coloque o catálogo de referência em **Tabela Completa** e os itens a revisar em **Tabela a Tratar**. Preserve os códigos como texto.
+2. Execute a auditoria. Na aba **Auditoria NCM**, compare a descrição original com as justificativas das três melhores opções, quando houver.
+3. Se os candidatos diferirem em material ou finalidade, confirme esses atributos na ficha técnica. A pontuação ordena a revisão e não mede a probabilidade de acerto fiscal.
+
+**Para explorar o código** · [script.py](script.py)
+
 ## Funcionalidades
 
 - Leitura do catálogo na aba `Tabela Completa` e dos itens na aba `Tabela a Tratar`.
