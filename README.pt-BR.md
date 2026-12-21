@@ -10,6 +10,12 @@
 
 Ferramenta de linha de comando em Python para apoiar a revisão de classificações NCM em planilhas Excel. Compara descrições de itens com o catálogo NCM/TIPI, ranqueia candidatos e gera uma planilha de resultado com recomendações e justificativas.
 
+## Demonstração visual
+
+![Tabela de auditoria com descrições, duas opções e a pontuação da primeira](docs/demo-preview.jpg)
+
+Seleção de colunas da planilha gerada com 12 itens, formatada para esta prévia. Todos os códigos são fictícios. A pontuação ajuda a ordenar a revisão e não valida o enquadramento fiscal.
+
 ## Exemplo ilustrativo
 
 Descrições quase iguais podem omitir atributos importantes. O auditor organiza a fila de revisão e mostra os motivos da comparação com o catálogo.

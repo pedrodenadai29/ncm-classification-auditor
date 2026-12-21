@@ -8,6 +8,12 @@
 
 Python command-line tool for assisting Brazilian NCM/TIPI classification review in Excel. It compares item descriptions with a reference catalog, ranks candidates and exports recommendations with explanations.
 
+## Visual demonstration
+
+![Sample audit table showing descriptions, two candidates and the first score](docs/demo-preview.jpg)
+
+Selected columns from a 12-item Excel export, formatted for this preview. All codes are fictional. The score ranks candidates and does not certify a tax classification.
+
 ## Worked example
 
 Similar descriptions can hide missing attributes. The auditor prioritizes review and exposes the reasons behind catalog matches.
