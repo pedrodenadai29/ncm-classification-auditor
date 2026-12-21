@@ -6,6 +6,14 @@
 
 Python command-line tool for assisting Brazilian NCM/TIPI classification review in Excel. It compares item descriptions with a reference catalog, ranks candidates and exports recommendations with explanations.
 
+## How should I review an NCM suggestion?
+
+1. In NCM.xlsx, put the reference catalog in **Tabela Completa** and the items under review in **Tabela a Tratar**. Keep codes as text.
+2. Run the audit. In **Auditoria NCM**, compare the original description with the explanations for up to three candidates.
+3. If candidates differ in material or intended use, verify those attributes against the technical specification. Scores prioritize review and do not measure the probability of a correct tax classification.
+
+**Explore the code** · [script.py](script.py)
+
 ## Features
 
 - Flexible header detection, description normalization and preservation of NCM codes as text.
@@ -39,4 +47,4 @@ Scores are heuristic, not calibrated probabilities or automatic fiscal decisions
 
 [Project context](PROJECT_CONTEXT.md) · [Input data](docs/INPUT_DATA.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
