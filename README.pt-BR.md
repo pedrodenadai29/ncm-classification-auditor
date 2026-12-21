@@ -1,18 +1,40 @@
 # Auditoria Assistida de NCM/TIPI
 
+![Python](https://img.shields.io/badge/Python-16324F?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-096B66?style=flat-square) ![RapidFuzz](https://img.shields.io/badge/RapidFuzz-365B89?style=flat-square) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-635084?style=flat-square)
+
 **Demonstração:** Ferramenta Python de linha de comando; planilha de entrada não incluída.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/ncm-classification-auditor/actions)
+[English](README.md) · [GitHub Actions](https://github.com/pedrodenadai29/ncm-classification-auditor/actions)
 
 ## Visão geral
 
 Ferramenta de linha de comando em Python para apoiar a revisão de classificações NCM em planilhas Excel. Compara descrições de itens com o catálogo NCM/TIPI, ranqueia candidatos e gera uma planilha de resultado com recomendações e justificativas.
+
+## Exemplo ilustrativo
+
+Descrições quase iguais podem omitir atributos importantes. O auditor organiza a fila de revisão e mostra os motivos da comparação com o catálogo.
+
+| Situação | Como interpretar |
+| --- | --- |
+| “Tubo 25 mm” | Faltam características para distinguir candidatos. Solicite a especificação do material e a aplicação. |
+| “Tubo de aço 25 mm” | Confira se o material aparece nas justificativas e valide as demais características técnicas antes da decisão fiscal. |
 
 ## Como revisar uma sugestão de NCM?
 
 1. Em NCM.xlsx, coloque o catálogo de referência em **Tabela Completa** e os itens a revisar em **Tabela a Tratar**. Preserve os códigos como texto.
 2. Execute a auditoria. Na aba **Auditoria NCM**, compare a descrição original com as justificativas das três melhores opções, quando houver.
 3. Se os candidatos diferirem em material ou finalidade, confirme esses atributos na ficha técnica. A pontuação ordena a revisão e não mede a probabilidade de acerto fiscal.
+
+## Fluxo de trabalho
+
+```mermaid
+flowchart TD
+    A["Tabela Completa"] --> C["Normalização"]
+    B["Tabela a Tratar"] --> C
+    C --> D["Comparação"]
+    D --> E["Candidatos"]
+    E --> F["Revisão técnica"]
+```
 
 **Para explorar o código** · [script.py](script.py)
 
